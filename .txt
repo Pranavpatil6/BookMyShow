@@ -1,0 +1,12 @@
+post /regiter
+post /login
+get /getmovie
+get /getmoviebyid
+post /addmovie
+delete /deletemovie
+
+Post /hallbyid/getallmovies
+post /hallbyid/getmoviebyid
+
+Get /hallbyid/screns
+
